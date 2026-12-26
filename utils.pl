@@ -9,7 +9,7 @@ write_instruction(swap(A, B)) :-
   write(B).
 
 write_instruction(xor(A, B)) :-
-  write("SWAP "),
+  write("XOR "),
   write(A),
   write(" "),
   write(B).
@@ -19,7 +19,7 @@ write_instruction(inc(X)) :-
   write(X).
 
 write_instruction(dec(X)) :-
-  write("INC "),
+  write("DEC "),
   write(X).
 
 write_instruction(add(A, B)) :-
